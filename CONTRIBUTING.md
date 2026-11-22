@@ -13,6 +13,8 @@
 - [commitlint.config.ts](https://commitlint.js.org/reference/configuration.html#config-via-file) – Configuration of [commitlint](https://commitlint.js.org);
 - [CONTRIBUTING.md](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors);
 - [eslint.config.ts](https://eslint.org/docs/latest/use/configure/configuration-files) – Configuration of [ESLint](https://eslint.org);
+- index.js – Index of the project;
+- module.js – Module;
 - node_modules – [Node.js](https://nodejs.org) dependencies;
 - [package-lock.json](https://docs.npmjs.com/cli/v7/configuring-npm/package-lock-json) – [npm](https://www.npmjs.com) lock;
 - [package.json](https://docs.npmjs.com/cli/v11/configuring-npm/package-json) – Configuration of the [Node.js](https://nodejs.org) project;
@@ -21,8 +23,8 @@
 - [release-it.config.ts](https://github.com/release-it/release-it/blob/main/docs/configuration.md#configuration) – Configuration of [release-it](https://github.com/release-it/release-it);
 - source – Source code;
   - features – Features;
-  - index.ts – Index;
-  - module.ts – Module;
+  - index.js – Index;
+  - module.js – Module;
   - utilities – Utilities;
 - testing – Testing code;
   - core – Core modules;
