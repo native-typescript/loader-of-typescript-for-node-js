@@ -34,7 +34,10 @@
 		"node": ">=26.9.0",
 		"npm": ">=11.19.1"
 	},
-	"exports": "./module.js",
+	"exports": {
+		".": "./module.js",
+		"./entrypoint": "./source/entrypoint.js"
+	},
 	"homepage": "https://github.com/native-typescript/loader-of-typescript-for-node-js#readme",
 	"name": "@native-typescript/loader-of-typescript-for-node-js",
 	"publishConfig": {

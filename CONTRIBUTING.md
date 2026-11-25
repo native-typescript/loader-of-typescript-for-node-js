@@ -22,7 +22,10 @@
 - [README.md](https://en.wikipedia.org/wiki/README);
 - [release-it.config.ts](https://github.com/release-it/release-it/blob/main/docs/configuration.md#configuration) – Configuration of [release-it](https://github.com/release-it/release-it);
 - source – Source code;
+  - entrypoint.js – Entrypoint that registers the TypeScript loading hook;
   - features – Features;
+    - loading – Loading of TypeScript;
+    - optionsOfLoadingTypescriptHook.js – Options of the hook of loading of TypeScript;
   - index.js – Index;
   - module.js – Module;
   - utilities – Utilities;
