@@ -23,7 +23,7 @@
 		"expect": "30.5.2",
 		"jiti": "2.7.0",
 		"prettier": "3.10.3",
-		"release-it": "21.2.0",
+		"release-it": "21.3.0",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.76.0"
 	},
